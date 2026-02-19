@@ -1,0 +1,42 @@
+{
+  "title": "prelit_01A_sil",
+  "date": "4/02/26",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "prelit_04b_sil.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 15,
+  "mediaFiles": 18,
+  "totalSize": 533928,
+  "files": [
+    "22.png",
+    "ballena-resized.jpg",
+    "ballena.mp3",
+    "cangrejo-resized.jpg",
+    "cangrejo.mp3",
+    "delfin-resized.jpg",
+    "delfin.mp3",
+    "favicon.ico",
+    "foca-resized.jpg",
+    "foca.mp3",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "nutria-resized.jpg",
+    "nutria.mp3",
+    "pirana-resized.jpg",
+    "pirana.mp3",
+    "prelit_04b_sil.jclic",
+    "prelit_04b_sil.jclic.js",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json"
+  ]
+}
